@@ -1,0 +1,6 @@
+.env
+pkey.txt
+proxies.txt
+logs/
+node_modules/
+*.log
